@@ -58,4 +58,4 @@ jobs:
             dist/VeilText_STX1_Tool.exe
             dist/SHA256.txt
           if-no-files-found: error
-          retention-days: 90
+          retention-days: 1
